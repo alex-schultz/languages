@@ -1,0 +1,156 @@
+#,Category,English,Korean,Romanization,Sounds Like,Register,Situation,Usage notes
+1,Greetings & Politeness,Hello,안녕하세요,an-nyeong-ha-se-yo,ahn-nyong-hah-seh-yo,Polite,,"The standard hello for any adult, at any time of day."
+2,Greetings & Politeness,Good morning,좋은 아침입니다,jo-eun a-chim-im-ni-da,joh-oon ah-cheem-eem-nee-dah,Formal,,Rare in practice; most people simply say 안녕하세요 in the morning too.
+3,Greetings & Politeness,Good evening,안녕하세요,an-nyeong-ha-se-yo,ahn-nyong-hah-seh-yo,Polite,,"Korean uses the same hello at any time of day, evenings included."
+4,Greetings & Politeness,Good night,안녕히 주무세요,an-nyeong-hi ju-mu-se-yo,ahn-nyong-hee joo-moo-seh-yo,Polite,,Respectful; right for elders and people you are not close to.
+5,Greetings & Politeness,Goodbye,안녕히 가세요,an-nyeong-hi ga-se-yo,ahn-nyong-hee gah-seh-yo,Polite,said to someone who is leaving,"Said to someone who is leaving. If you are the one leaving, use the other form."
+6,Greetings & Politeness,See you later,나중에 봐요,na-jung-e bwa-yo,nah-joong-eh bwah-yo,Polite,,
+7,Greetings & Politeness,Please,부탁합니다,bu-tak-ham-ni-da,boo-tahk-ahm-nee-dah,Formal,asking a favour,"""I ask this of you."" To ask for a thing, name it and add 주세요 (ju-se-yo)."
+8,Greetings & Politeness,Thank you,감사합니다,gam-sa-ham-ni-da,gahm-sah-hahm-nee-dah,Formal,,Safe with everyone.
+9,Greetings & Politeness,Thank you very much,정말 감사합니다,jeong-mal gam-sa-ham-ni-da,jong-mahl gahm-sah-hahm-nee-dah,Formal,,
+10,Greetings & Politeness,You're welcome,천만에요,cheon-man-e-yo,chon-mahn-eh-yo,Polite,,"Textbook reply, rarely said."
+11,Greetings & Politeness,Yes,네,ne,neh,Polite,,
+12,Greetings & Politeness,No,아니요,a-ni-yo,ah-nee-yo,Polite,,
+13,Greetings & Politeness,Excuse me,실례합니다,sil-lye-ham-ni-da,sheel-lyeh-hahm-nee-dah,Formal,interrupting someone,For interrupting or passing someone.
+14,Greetings & Politeness,I'm sorry,죄송합니다,joe-song-ham-ni-da,chway-song-hahm-nee-dah,Formal,apologising,Use this one with strangers and elders.
+15,Greetings & Politeness,Nice to meet you,만나서 반갑습니다,man-na-seo ban-gap-seum-ni-da,mahn-nah-saw bahn-gahp-soom-nee-dah,Formal,,
+16,Greetings & Politeness,Welcome,환영합니다,hwan-yeong-ham-ni-da,hwahn-yong-hahm-nee-dah,Formal,,
+17,Conversation Basics,How are you?,어떻게 지내세요?,eo-tteo-ke ji-nae-se-yo?,aw-taw-keh jee-neh-seh-yo,Polite,,Respectful form.
+18,Conversation Basics,"I'm fine, thanks","잘 지내요, 감사합니다","jal ji-nae-yo, gam-sa-ham-ni-da","jahl jee-neh-yo, gahm-sah-hahm-nee-dah",Polite,,
+19,Conversation Basics,What's your name?,이름이 뭐예요?,i-reum-i mwo-ye-yo?,ee-room-ee mwaw-yeh-yo,Polite,,
+20,Conversation Basics,My name is...,제 이름은 ...입니다,je i-reum-eun ...im-ni-da,jeh ee-room-oon ...eem-nee-dah,Formal,,
+21,Conversation Basics,Where are you from?,어디에서 왔어요?,eo-di-e-seo wa-sseo-yo?,aw-dee-eh-saw wah-saw-yo,Polite,,
+22,Conversation Basics,I'm from...,저는 ...에서 왔어요,jeo-neun ...e-seo wa-sseo-yo,jaw-noon ...eh-saw wah-saw-yo,Polite,,
+23,Conversation Basics,Do you speak English?,영어 할 수 있어요?,yeong-eo hal su i-sseo-yo?,yong-aw hahl soo ee-saw-yo,Polite,,
+24,Conversation Basics,I don't understand,이해가 안 돼요,i-hae-ga an dwae-yo,ee-heh-gah ahn dweh-yo,Polite,,
+25,Conversation Basics,I don't know,몰라요,mol-la-yo,mohl-lah-yo,Polite,,Can sound curt; the softer form is safer with strangers.
+26,Conversation Basics,Please speak slowly,천천히 말해 주세요,cheon-cheon-hi mal-hae ju-se-yo,chon-chon-hee mahl-heh joo-seh-yo,Polite,,
+27,Conversation Basics,Can you repeat that?,다시 말해 주세요,da-si mal-hae ju-se-yo,dah-shee mahl-heh joo-seh-yo,Polite,,
+28,Conversation Basics,How do you say...?,...을 어떻게 말해요?,...eul eo-tteo-ke mal-hae-yo?,...ool aw-taw-keh mahl-heh-yo,Polite,,
+29,Question Words,What?,뭐?,mwo?,mwaw,Informal,asking what something is,"A bare question word is casual. With adults you don't know, use the polite form."
+30,Question Words,Who?,누구?,nu-gu?,noo-goo,Informal,,Bare question word; casual.
+31,Question Words,Where?,어디?,eo-di?,aw-dee,Informal,,Bare question word; casual.
+32,Question Words,When?,언제?,eon-je?,awn-jeh,Informal,,Bare question word; casual.
+33,Question Words,Why?,왜?,wae?,weh,Informal,,Bare question word; casual.
+34,Question Words,How?,어떻게?,eo-tteo-ke?,aw-taw-keh,Informal,,Bare question word; casual.
+35,Question Words,How much?,얼마?,eol-ma?,awl-mah,Informal,,Bare question word; casual.
+36,Question Words,Which?,어느 것?,eo-neu geot?,aw-noo gawt,Informal,,Bare question word; casual.
+37,Numbers,One,일,il,eel,Any setting,,
+38,Numbers,Two,이,i,ee,Any setting,,
+39,Numbers,Three,삼,sam,sahm,Any setting,,
+40,Numbers,Four,사,sa,sah,Any setting,,
+41,Numbers,Five,오,o,oh,Any setting,,
+42,Numbers,Six,육,yuk,yook,Any setting,,
+43,Numbers,Seven,칠,chil,cheel,Any setting,,
+44,Numbers,Eight,팔,pal,pahl,Any setting,,
+45,Numbers,Nine,구,gu,goo,Any setting,,
+46,Numbers,Ten,십,sip,sheep,Any setting,,
+47,Numbers,One hundred,백,baek,bek,Any setting,,
+48,Time,Today,오늘,o-neul,oh-nool,Any setting,,
+49,Time,Tomorrow,내일,nae-il,neh-eel,Any setting,,
+50,Time,Yesterday,어제,eo-je,aw-jeh,Any setting,,
+51,Time,Now,지금,ji-geum,jee-goom,Any setting,,
+52,Time,Later,나중에,na-jung-e,nah-joong-eh,Any setting,,
+53,Time,Morning,아침,a-chim,ah-cheem,Any setting,,
+54,Time,Afternoon,오후,o-hu,oh-hoo,Any setting,,
+55,Time,Night,밤,bam,bahm,Any setting,,
+56,Time,Day,하루,ha-ru,hah-roo,Any setting,,
+57,Time,Week,주,ju,joo,Any setting,,
+58,Getting Around,Where is...?,...이 어디에 있어요?,...i eo-di-e i-sseo-yo?,...ee aw-dee-eh ee-saw-yo,Polite,,
+59,Getting Around,Bathroom,화장실,hwa-jang-sil,hwah-jahng-sheel,Any setting,,
+60,Getting Around,Hotel,호텔,ho-tel,hoh-tel,Any setting,,
+61,Getting Around,Airport,공항,gong-hang,gohng-hahng,Any setting,,
+62,Getting Around,Train station,기차역,gi-cha-yeok,ghee-chah-yawk,Any setting,,
+63,Getting Around,Bus,버스,beo-seu,baw-soo,Any setting,,
+64,Getting Around,Taxi,택시,taek-si,tek-shee,Any setting,,
+65,Getting Around,Ticket,표,pyo,pyoh,Any setting,,
+66,Getting Around,Left,왼쪽,oen-jjok,wen-jjohk,Any setting,,
+67,Getting Around,Right,오른쪽,o-reun-jjok,oh-roon-jjohk,Any setting,,
+68,Getting Around,Straight ahead,직진,jik-jin,jeek-jeen,Any setting,,
+69,Getting Around,Here,여기,yeo-gi,yaw-ghee,Any setting,,
+70,Getting Around,There,저기,jeo-gi,jaw-ghee,Any setting,,
+71,Getting Around,I'm lost,길을 잃었어요,gil-eul il-eo-sseo-yo,ghee-rool eel-aw-saw-yo,Polite,,
+72,Food & Dining,Restaurant,식당,sik-dang,sheek-dahng,Any setting,,
+73,Food & Dining,Water,물,mul,mool,Any setting,,
+74,Food & Dining,Coffee,커피,keo-pi,kaw-pee,Any setting,,
+75,Food & Dining,Tea,차,cha,chah,Any setting,,
+76,Food & Dining,Beer,맥주,maek-ju,mek-joo,Any setting,,
+77,Food & Dining,Wine,와인,wa-in,wah-een,Any setting,,
+78,Food & Dining,Bread,빵,ppang,ppahng,Any setting,,
+79,Food & Dining,Food,음식,eum-sik,oom-sheek,Any setting,,
+80,Food & Dining,I would like...,...을 주세요,...eul ju-se-yo,...ool joo-seh-yo,Polite,,The standard way to order or ask for an item.
+81,Food & Dining,"The bill, please",계산서 주세요,gye-san-seo ju-se-yo,gyeh-sahn-saw joo-seh-yo,Polite,,
+82,Food & Dining,How much does it cost?,얼마예요?,eol-ma-ye-yo?,awl-mah-yeh-yo,Polite,,
+83,Food & Dining,Money,돈,don,dohn,Any setting,,
+84,Food & Dining,Delicious,맛있어요,ma-si-sseo-yo,mah-shee-saw-yo,Polite,,
+85,Food & Dining,I'm hungry,배고파요,bae-go-pa-yo,beh-goh-pah-yo,Polite,,
+86,Essential Words,Help!,도와주세요!,do-wa-ju-se-yo!,doh-wah-joo-seh-yo,Polite,,
+87,Essential Words,Doctor,의사,ui-sa,wee-sah,Any setting,,The plain word. Address a doctor with the respectful title.
+88,Essential Words,Police,경찰,gyeong-chal,gyong-chahl,Any setting,,
+89,Essential Words,I need...,...이 필요해요,...i pil-yo-hae-yo,...ee peel-yo-heh-yo,Polite,,
+90,Essential Words,I want...,...을 원해요,...eul won-hae-yo,...ool wawn-heh-yo,Polite,,"Correct but stiff. To ask for a thing use ...을 주세요; for ""I want to..."" use the form below."
+91,Essential Words,I like it,좋아해요,jo-a-hae-yo,joh-ah-heh-yo,Polite,,
+92,Essential Words,Good,좋아요,jo-a-yo,joh-ah-yo,Polite,"good; also ""I like it"" or ""sounds good""",Describing words on these cards end in polite -요. Drop the 요 only with close friends.
+93,Essential Words,Bad,나빠요,na-ppa-yo,nah-ppah-yo,Polite,,
+94,Essential Words,Big,커요,keo-yo,kaw-yo,Polite,,
+95,Essential Words,Small,작아요,jag-a-yo,jah-gah-yo,Polite,,
+96,Essential Words,Hot,뜨거워요,tteu-geo-wo-yo,ttoo-gaw-waw-yo,Polite,hot to the touch; food,
+97,Essential Words,Cold,차가워요,cha-ga-wo-yo,chah-gah-waw-yo,Polite,cold to the touch; drinks,
+98,Essential Words,Open,영업 중,yeong-eop jung,yong-awp joong,Any setting,sign on a shop,
+99,Essential Words,Closed,영업 종료,yeong-eop jong-nyo,yong-awp johng-nyo,Any setting,sign on a shop,
+100,Essential Words,Cheers!,건배!,geon-bae!,gawn-beh,Any setting,,"Pour for others, not yourself, and turn slightly away from elders as you drink."
+101,Helping a Visitor,Can I help you?,도와드릴까요?,do-wa-deu-ril-kka-yo?,doh-wah-doo-reel-kkah-yo,Polite,offering help to a stranger,
+102,Helping a Visitor,Are you lost?,길을 잃으셨어요?,gil-eul il-eu-syeo-sseo-yo?,ghee-rool ee-roo-shaw-saw-yo,Polite,,
+103,Helping a Visitor,Where do you want to go?,어디에 가고 싶으세요?,eo-di-e ga-go si-peu-se-yo?,aw-dee-eh gah-goh shee-poo-seh-yo,Polite,,
+104,Helping a Visitor,Follow me,따라오세요,tta-ra-o-se-yo,ttah-rah-oh-seh-yo,Polite,,
+105,Helping a Visitor,This way,이쪽이에요,i-jjok-i-e-yo,ee-jjoh-ghee-eh-yo,Polite,showing someone the way,
+106,Helping a Visitor,It's near,가까워요,ga-kka-wo-yo,gah-kkah-waw-yo,Polite,,
+107,Helping a Visitor,It's far,멀어요,meol-eo-yo,maw-raw-yo,Polite,,
+108,Helping a Visitor,Turn left,왼쪽으로 가세요,oen-jjok-eu-ro ga-se-yo,wen-jjoh-goo-roh gah-seh-yo,Polite,,
+109,Helping a Visitor,Wait a moment,잠시만요,jam-si-man-yo,jahm-shee-mahn-yo,Polite,,
+110,Helping a Visitor,Are you okay?,괜찮으세요?,gwaen-chan-eu-se-yo?,gwen-chah-noo-seh-yo,Polite,checking on someone,
+111,Helping a Visitor,Do you need a doctor?,의사가 필요하세요?,ui-sa-ga pil-yo-ha-se-yo?,wee-sah-gah peel-yo-hah-seh-yo,Polite,,
+112,Helping a Visitor,Don't worry,걱정하지 마세요,geok-jeong-ha-ji ma-se-yo,gawk-jong-hah-jee mah-seh-yo,Polite,,
+113,Helping a Visitor,No problem,문제없어요,mun-je-eop-seo-yo,moon-jeh-awp-saw-yo,Polite,,
+114,Helping a Visitor,I speak a little Korean,한국어를 조금 해요,han-gug-eo-reul jo-geum hae-yo,hahn-goo-gaw-rool joh-goom heh-yo,Polite,,
+115,Helping a Visitor,Do you understand?,이해하셨어요?,i-hae-ha-syeo-sseo-yo?,ee-heh-hah-shaw-saw-yo,Polite,,
+116,Helping a Visitor,I'll get help,도움을 요청할게요,do-um-eul yo-cheong-hal-ge-yo,doh-oo-mool yo-chong-hahl-geh-yo,Polite,,
+117,Helping a Visitor,Be careful,조심하세요,jo-sim-ha-se-yo,joh-sheem-hah-seh-yo,Polite,,
+118,Helping a Visitor,Have a good trip,좋은 여행 되세요,jo-eun yeo-haeng doe-se-yo,joh-oon yaw-heng dweh-seh-yo,Polite,,
+119,Travel Essentials,Can you help me?,도와주실 수 있어요?,do-wa-ju-sil su i-sseo-yo?,doh-wah-joo-sheel soo ee-saw-yo,Polite,"asking a stranger, not an emergency",
+120,Travel Essentials,I don't speak Korean,한국어를 못해요,han-gug-eo-reul mot-hae-yo,hahn-goo-gaw-rool moh-teh-yo,Polite,,
+121,Travel Essentials,Can you write it down?,써 주실 수 있어요?,sseo ju-sil su i-sseo-yo?,ssaw joo-sheel soo ee-saw-yo,Polite,,
+122,Travel Essentials,How do I get to...?,...에 어떻게 가요?,...e eo-tteo-ke ga-yo?,...eh aw-taw-keh gah-yo,Polite,,Say the place first.
+123,Travel Essentials,"To this address, please",이 주소로 가 주세요,i ju-so-ro ga ju-se-yo,ee joo-soh-roh gah joo-seh-yo,Polite,in a taxi,Said to a taxi driver while showing the address.
+124,Travel Essentials,"Stop here, please",여기서 세워 주세요,yeo-gi-seo se-wo ju-se-yo,yaw-ghee-saw seh-waw joo-seh-yo,Polite,in a taxi,
+125,Travel Essentials,What time is it?,지금 몇 시예요?,ji-geum myeot si-ye-yo?,jee-goom myawt shee-yeh-yo,Polite,,
+126,Travel Essentials,What time does it open?,몇 시에 열어요?,myeot si-e yeol-eo-yo?,myawt shee-eh yaw-raw-yo,Polite,,
+127,Travel Essentials,Exit,출구,chul-gu,chool-goo,Any setting,on a sign,
+128,Travel Essentials,Men,남자,nam-ja,nahm-jah,Any setting,on a restroom door,
+129,Travel Essentials,I have a reservation,예약했어요,ye-yak-hae-sseo-yo,yeh-yah-keh-saw-yo,Polite,,
+130,Travel Essentials,What's the Wi-Fi password?,와이파이 비밀번호가 뭐예요?,wa-i-pa-i bi-mil-beon-ho-ga mwo-ye-yo?,wah-ee-pah-ee bee-meel-bawn-hoh-gah mwaw-yeh-yo,Polite,,
+131,Travel Essentials,Can you take our photo?,사진 좀 찍어 주실 수 있어요?,sa-jin jom jjig-eo ju-sil su i-sseo-yo?,sah-jeen johm jjee-gaw joo-sheel soo ee-saw-yo,Polite,,
+132,Travel Essentials,Let's go,가요,ga-yo,gah-yo,Polite,,
+133,Travel Essentials,This one,이거,i-geo,ee-gaw,Any setting,pointing at something,
+134,Travel Essentials,With...,...하고,...ha-go,...hah-goh,Any setting,"ordering, as in ""with milk""","Attached after the thing; also means ""and""."
+135,Travel Essentials,Without...,... 빼고,... ppae-go,...ppeh-goh,Any setting,"ordering, as in ""without ice""","""Leaving out""; say the thing first. Handy when ordering."
+136,Travel Essentials,A little,조금,jo-geum,joh-goom,Any setting,,
+137,Travel Essentials,More,더,deo,daw,Any setting,,
+138,Shopping & Money,Do you have...?,... 있어요?,... i-sseo-yo?,...ee-saw-yo,Polite,in a shop or restaurant,Say the thing first.
+139,Shopping & Money,Can I pay by card?,카드 돼요?,ka-deu dwae-yo?,kah-doo dweh-yo,Polite,,
+140,Shopping & Money,Cash,현금,hyeon-geum,hyawn-goom,Any setting,,
+141,Shopping & Money,ATM,현금인출기,hyeon-geum-in-chul-gi,hyawn-goom-een-chool-ghee,Any setting,,People also just say ATM.
+142,Shopping & Money,Too expensive,너무 비싸요,neo-mu bi-ssa-yo,naw-moo bee-ssah-yo,Polite,,
+143,Shopping & Money,I'm just looking,그냥 볼게요,geu-nyang bol-ge-yo,goo-nyahng bohl-geh-yo,Polite,in a shop,
+144,Food & Dining,"A table for two, please",두 명이에요,du myeong-i-e-yo,doo myong-ee-eh-yo,Polite,,"Literally ""two people"": what you tell staff at the door."
+145,Food & Dining,"The menu, please",메뉴판 주세요,me-nyu-pan ju-se-yo,meh-nyoo-pahn joo-seh-yo,Polite,,
+146,Food & Dining,I'm vegetarian,저는 채식주의자예요,jeo-neun chae-sik-ju-ui-ja-ye-yo,jaw-noon cheh-sheek-joo-ee-jah-yeh-yo,Polite,,
+147,Food & Dining,I'm allergic to...,... 알레르기가 있어요,... al-le-reu-gi-ga i-sseo-yo,...ahl-leh-roo-ghee-gah ee-saw-yo,Polite,,Say the food first.
+148,Emergencies & Health,Call an ambulance!,구급차를 불러 주세요!,gu-geup-cha-reul bul-leo ju-se-yo!,goo-goop-chah-rool bool-law joo-seh-yo,Polite,,
+149,Emergencies & Health,Call the police!,경찰을 불러 주세요!,gyeong-chal-eul bul-leo ju-se-yo!,gyong-chah-rool bool-law joo-seh-yo,Polite,,
+150,Emergencies & Health,Hospital,병원,byeong-won,byong-wawn,Any setting,,
+151,Emergencies & Health,Pharmacy,약국,yak-guk,yahk-gook,Any setting,,
+152,Emergencies & Health,I don't feel well,몸이 안 좋아요,mom-i an jo-a-yo,moh-mee ahn joh-ah-yo,Polite,,
+153,Emergencies & Health,It hurts here,여기가 아파요,yeo-gi-ga a-pa-yo,yaw-ghee-gah ah-pah-yo,Polite,,
+154,Emergencies & Health,I lost my passport,여권을 잃어버렸어요,yeo-gwon-eul il-eo-beo-ryeo-sseo-yo,yaw-gwaw-nool ee-raw-baw-ryaw-saw-yo,Polite,,
+155,Emergencies & Health,My bag was stolen,가방을 도둑맞았어요,ga-bang-eul do-dung-ma-ja-sseo-yo,gah-bahng-ool doh-doong-mah-jah-saw-yo,Polite,,

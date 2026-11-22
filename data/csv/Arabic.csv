@@ -1,0 +1,156 @@
+#,Category,English,Arabic,Transliteration,Register,Situation,Usage notes
+1,Greetings & Politeness,Hello,مرحبا,MAR-ha-ban,Any setting,,Friendly and neutral.
+2,Greetings & Politeness,Good morning,صباح الخير,sa-BAH al-KHAYR,Any setting,,
+3,Greetings & Politeness,Good evening,مساء الخير,ma-SA' al-KHAYR,Any setting,,
+4,Greetings & Politeness,Good night,تصبح على خير,TUS-bih a-la KHAYR,Any setting,,Said to a man.
+5,Greetings & Politeness,Goodbye,مع السلامة,MA-a as-sa-LA-ma,Any setting,,
+6,Greetings & Politeness,See you later,أراك لاحقاً,a-RA-ka LA-hi-qan,Any setting,,Said to a man.
+7,Greetings & Politeness,Please,من فضلك,min FAD-lik,Any setting,asking for something,Short spoken form. In everyday dialects a man hears FAD-lak and a woman FAD-lik.
+8,Greetings & Politeness,Thank you,شكراً,SHUK-ran,Any setting,,
+9,Greetings & Politeness,Thank you very much,شكراً جزيلاً,SHUK-ran ja-ZEE-lan,Any setting,,
+10,Greetings & Politeness,You're welcome,عفواً,AF-wan,Any setting,,"Also used for ""excuse me"" and ""pardon?""."
+11,Greetings & Politeness,Yes,نعم,NA-am,Any setting,,
+12,Greetings & Politeness,No,لا,la,Any setting,,
+13,Greetings & Politeness,Excuse me,لو سمحت,law sa-MAHT,Any setting,getting someone's attention,Said to a man.
+14,Greetings & Politeness,I'm sorry,آسف,AA-sif,Any setting,apologising,Man speaking.
+15,Greetings & Politeness,Nice to meet you,تشرفنا,ta-shar-RAF-na,Any setting,,
+16,Greetings & Politeness,Welcome,أهلاً وسهلاً,AH-lan wa SAH-lan,Any setting,,
+17,Conversation Basics,How are you?,كيف حالك؟,KAY-fa HA-luk?,Any setting,,Said to a man.
+18,Conversation Basics,"I'm fine, thanks",أنا بخير، شكراً,"a-na bi-KHAYR, SHUK-ran",Any setting,,Most people answer with al-hamdu lillah first.
+19,Conversation Basics,What's your name?,ما اسمك؟,ma IS-muk?,Any setting,,Said to a man.
+20,Conversation Basics,My name is...,اسمي...,IS-mee...,Any setting,,
+21,Conversation Basics,Where are you from?,من أين أنت؟,min AY-na AN-ta?,Any setting,,Said to a man.
+22,Conversation Basics,I'm from...,أنا من...,A-na min...,Any setting,,
+23,Conversation Basics,Do you speak English?,هل تتكلم الإنجليزية؟,hal ta-ta-KAL-lam al-in-glee-ZEE-ya?,Any setting,,Said to a man.
+24,Conversation Basics,I don't understand,لا أفهم,la AF-ham,Any setting,,
+25,Conversation Basics,I don't know,لا أعرف,la AA-rif,Any setting,,
+26,Conversation Basics,Please speak slowly,تكلم ببطء من فضلك,ta-KAL-lam bi-BUT' min FAD-lik,Any setting,,Said to a man.
+27,Conversation Basics,Can you repeat that?,أعد من فضلك,a-ID min FAD-lik,Any setting,,Said to a man.
+28,Conversation Basics,How do you say...?,كيف تقول...؟,KAY-fa ta-QOOL...?,Any setting,,Said to a man.
+29,Question Words,What?,ماذا؟,MA-dha?,Any setting,asking what something is,
+30,Question Words,Who?,من؟,man?,Any setting,,
+31,Question Words,Where?,أين؟,AY-na?,Any setting,,
+32,Question Words,When?,متى؟,MA-ta?,Any setting,,
+33,Question Words,Why?,لماذا؟,li-MA-dha?,Any setting,,
+34,Question Words,How?,كيف؟,KAY-fa?,Any setting,,
+35,Question Words,How much?,كم؟,kam?,Any setting,,
+36,Question Words,Which?,أي؟,ayy?,Any setting,,
+37,Numbers,One,واحد,WA-hid,Any setting,,
+38,Numbers,Two,اثنان,ith-NAN,Any setting,,
+39,Numbers,Three,ثلاثة,tha-LA-tha,Any setting,,
+40,Numbers,Four,أربعة,AR-ba-a,Any setting,,
+41,Numbers,Five,خمسة,KHAM-sa,Any setting,,
+42,Numbers,Six,ستة,SIT-ta,Any setting,,
+43,Numbers,Seven,سبعة,SAB-a,Any setting,,
+44,Numbers,Eight,ثمانية,tha-MA-ni-ya,Any setting,,
+45,Numbers,Nine,تسعة,TIS-a,Any setting,,
+46,Numbers,Ten,عشرة,ASH-a-ra,Any setting,,
+47,Numbers,One hundred,مئة,MI-a,Any setting,,
+48,Time,Today,اليوم,al-YAWM,Any setting,,
+49,Time,Tomorrow,غداً,GHA-dan,Any setting,,
+50,Time,Yesterday,أمس,ams,Any setting,,
+51,Time,Now,الآن,al-AAN,Any setting,,
+52,Time,Later,لاحقاً,LA-hi-qan,Any setting,,
+53,Time,Morning,صباح,sa-BAH,Any setting,,
+54,Time,Afternoon,بعد الظهر,BA-d az-ZUHR,Any setting,,
+55,Time,Night,ليل,layl,Any setting,,
+56,Time,Day,يوم,yawm,Any setting,,
+57,Time,Week,أسبوع,us-BOO,Any setting,,
+58,Getting Around,Where is...?,أين...؟,AY-na...?,Any setting,,
+59,Getting Around,Bathroom,الحمام,al-ham-MAM,Any setting,,
+60,Getting Around,Hotel,فندق,FUN-duq,Any setting,,
+61,Getting Around,Airport,مطار,ma-TAR,Any setting,,
+62,Getting Around,Train station,محطة القطار,ma-HAT-tat al-qi-TAR,Any setting,,
+63,Getting Around,Bus,حافلة,HA-fi-la,Any setting,,
+64,Getting Around,Taxi,تاكسي,TAK-see,Any setting,,
+65,Getting Around,Ticket,تذكرة,TADH-ki-ra,Any setting,,
+66,Getting Around,Left,يسار,ya-SAR,Any setting,,
+67,Getting Around,Right,يمين,ya-MEEN,Any setting,,
+68,Getting Around,Straight ahead,على طول,a-la TOOL,Any setting,,
+69,Getting Around,Here,هنا,HU-na,Any setting,,
+70,Getting Around,There,هناك,hu-NAK,Any setting,,
+71,Getting Around,I'm lost,أنا ضائع,a-na DA-i,Any setting,,Man speaking.
+72,Food & Dining,Restaurant,مطعم,MAT-am,Any setting,,
+73,Food & Dining,Water,ماء,maa',Any setting,,
+74,Food & Dining,Coffee,قهوة,QAH-wa,Any setting,,
+75,Food & Dining,Tea,شاي,shay,Any setting,,
+76,Food & Dining,Beer,بيرة,BEE-ra,Any setting,,
+77,Food & Dining,Wine,نبيذ,na-BEEDH,Any setting,,
+78,Food & Dining,Bread,خبز,khubz,Any setting,,
+79,Food & Dining,Food,طعام,ta-AAM,Any setting,,
+80,Food & Dining,I would like...,أود...,a-WADD...,Any setting,,
+81,Food & Dining,"The bill, please",الحساب من فضلك,al-hi-SAB min FAD-lik,Any setting,,
+82,Food & Dining,How much does it cost?,بكم هذا؟,bi-KAM HA-dha?,Any setting,,
+83,Food & Dining,Money,نقود,nu-QOOD,Any setting,,
+84,Food & Dining,Delicious,لذيذ,la-DHEEDH,Any setting,,
+85,Food & Dining,I'm hungry,أنا جائع,a-na JA-i,Any setting,,Man speaking.
+86,Essential Words,Help!,النجدة!,an-NAJ-da!,Any setting,,
+87,Essential Words,Doctor,طبيب,ta-BEEB,Any setting,,A man.
+88,Essential Words,Police,شرطة,SHUR-ta,Any setting,,
+89,Essential Words,I need...,أحتاج...,ah-TAJ...,Any setting,,
+90,Essential Words,I want...,أريد...,u-REED...,Any setting,,
+91,Essential Words,I like it,يعجبني,yu-JI-bu-nee,Any setting,,
+92,Essential Words,Good,جيد,JAY-yid,Any setting,describing a thing,
+93,Essential Words,Bad,سيئ,SAY-yi',Any setting,,
+94,Essential Words,Big,كبير,ka-BEER,Any setting,,
+95,Essential Words,Small,صغير,sa-GHEER,Any setting,,
+96,Essential Words,Hot,حار,harr,Any setting,the weather; also spicy food,
+97,Essential Words,Cold,بارد,BA-rid,Any setting,describing a thing or the weather,
+98,Essential Words,Open,مفتوح,maf-TOOH,Any setting,a shop or a door,
+99,Essential Words,Closed,مغلق,MUGH-laq,Any setting,a shop or a door,
+100,Essential Words,Cheers!,في صحتك!,fee SIH-ha-tik!,Any setting,,"Said to a man. Many Arabic speakers don't drink alcohol, so don't assume a toast is welcome."
+101,Helping a Visitor,Can I help you?,هل تحتاج مساعدة؟,hal tah-TAJ mu-SAA-a-da?,Any setting,offering help to a stranger,Said to a man.
+102,Helping a Visitor,Are you lost?,هل أنت ضائع؟,hal AN-ta DA-i?,Any setting,,Said to a man.
+103,Helping a Visitor,Where do you want to go?,إلى أين تريد أن تذهب؟,i-la AY-na tu-REED an TADH-hab?,Any setting,,Said to a man.
+104,Helping a Visitor,Follow me,اتبعني,it-ta-BI-nee,Any setting,,Said to a man.
+105,Helping a Visitor,This way,من هنا,min HU-na,Any setting,showing someone the way,
+106,Helping a Visitor,It's near,قريب من هنا,qa-REEB min HU-na,Any setting,,
+107,Helping a Visitor,It's far,بعيد عن هنا,ba-EED an HU-na,Any setting,,
+108,Helping a Visitor,Turn left,انعطف يساراً,in-A-tif ya-SA-ran,Any setting,,Said to a man.
+109,Helping a Visitor,Wait a moment,لحظة من فضلك,LAH-dha min FAD-lik,Any setting,,
+110,Helping a Visitor,Are you okay?,هل أنت بخير؟,hal AN-ta bi-KHAYR?,Any setting,checking on someone,Said to a man.
+111,Helping a Visitor,Do you need a doctor?,هل تحتاج إلى طبيب؟,hal tah-TAJ i-la ta-BEEB?,Any setting,,Said to a man.
+112,Helping a Visitor,Don't worry,لا تقلق,la TAQ-laq,Any setting,,Said to a man.
+113,Helping a Visitor,No problem,لا مشكلة,la MUSH-ki-la,Any setting,,
+114,Helping a Visitor,I speak a little Arabic,أتكلم العربية قليلاً,a-ta-KAL-lam al-a-ra-BEE-ya qa-LEE-lan,Any setting,,
+115,Helping a Visitor,Do you understand?,هل تفهم؟,hal TAF-ham?,Any setting,,Said to a man.
+116,Helping a Visitor,I'll get help,سأطلب المساعدة,sa-AT-lub al-mu-SAA-a-da,Any setting,,
+117,Helping a Visitor,Be careful,انتبه,in-TA-bih,Any setting,,Said to a man.
+118,Helping a Visitor,Have a good trip,رحلة سعيدة,RIH-la sa-EE-da,Any setting,,
+119,Travel Essentials,Can you help me?,هل يمكنك مساعدتي؟,hal YUM-ki-nu-ka mu-SAA-a-da-tee?,Any setting,"asking a stranger, not an emergency",Said to a man.
+120,Travel Essentials,I don't speak Arabic,لا أتكلم العربية,la a-ta-KAL-lam al-a-ra-BEE-ya,Any setting,,
+121,Travel Essentials,Can you write it down?,هل يمكنك أن تكتبه؟,hal YUM-ki-nu-ka an TAK-tu-bah?,Any setting,,Said to a man.
+122,Travel Essentials,How do I get to...?,كيف أصل إلى...؟,KAY-fa A-si-lu i-la...?,Any setting,,
+123,Travel Essentials,"To this address, please",إلى هذا العنوان من فضلك,i-la HA-dha al-un-WAN min FAD-lik,Any setting,in a taxi,Said to a taxi driver while showing the address.
+124,Travel Essentials,"Stop here, please",قف هنا من فضلك,qif HU-na min FAD-lik,Any setting,in a taxi,Said to a man.
+125,Travel Essentials,What time is it?,كم الساعة؟,kam as-SAA-a?,Any setting,,
+126,Travel Essentials,What time does it open?,متى يفتح؟,MA-ta YAF-tah?,Any setting,,
+127,Travel Essentials,Exit,مخرج,MAKH-raj,Any setting,on a sign,
+128,Travel Essentials,Men,رجال,ri-JAL,Any setting,on a restroom door,
+129,Travel Essentials,I have a reservation,عندي حجز,IN-dee hajz,Any setting,,
+130,Travel Essentials,What's the Wi-Fi password?,ما كلمة سر الواي فاي؟,ma KA-li-mat sirr al-WAI-fai?,Any setting,,
+131,Travel Essentials,Can you take our photo?,هل يمكنك أن تصورنا؟,hal YUM-ki-nu-ka an tu-saw-WI-ra-na?,Any setting,,Said to a man.
+132,Travel Essentials,Let's go,هيا بنا,HAY-ya BI-na,Any setting,,
+133,Travel Essentials,This one,هذا,HA-dha,Any setting,pointing at something,هذه (HA-dhi-hi) when the thing is feminine.
+134,Travel Essentials,With...,مع...,MA-a...,Any setting,"ordering, as in ""with milk""",
+135,Travel Essentials,Without...,بدون...,bi-DOON...,Any setting,"ordering, as in ""without ice""",
+136,Travel Essentials,A little,قليلاً,qa-LEE-lan,Any setting,,
+137,Travel Essentials,More,أكثر,AK-thar,Any setting,,
+138,Shopping & Money,Do you have...?,هل عندك...؟,hal IN-da-ka...?,Any setting,in a shop or restaurant,Said to a man.
+139,Shopping & Money,Can I pay by card?,هل يمكنني الدفع بالبطاقة؟,hal YUM-ki-nu-nee ad-DAF bil-bi-TAA-qa?,Any setting,,
+140,Shopping & Money,Cash,نقداً,NAQ-dan,Any setting,,
+141,Shopping & Money,ATM,صراف آلي,sar-RAF AA-lee,Any setting,,
+142,Shopping & Money,Too expensive,غالٍ جداً,GHA-lin JID-dan,Any setting,,"Literally ""very expensive"". Bargaining is normal in markets, not in shops with marked prices."
+143,Shopping & Money,I'm just looking,أنا أتفرج فقط,a-na a-ta-FAR-raj FA-qat,Any setting,in a shop,
+144,Food & Dining,"A table for two, please",طاولة لشخصين من فضلك,TAA-wi-la li-shakh-SAYN min FAD-lik,Any setting,,
+145,Food & Dining,"The menu, please",قائمة الطعام من فضلك,QAA-i-mat at-ta-AAM min FAD-lik,Any setting,,
+146,Food & Dining,I'm vegetarian,أنا نباتي,a-na na-BAA-tee,Any setting,,Man speaking.
+147,Food & Dining,I'm allergic to...,عندي حساسية من...,IN-dee ha-saa-SEE-ya min...,Any setting,,
+148,Emergencies & Health,Call an ambulance!,اتصل بالإسعاف!,it-TA-sil bil-is-AAF!,Any setting,,Said to a man.
+149,Emergencies & Health,Call the police!,اتصل بالشرطة!,it-TA-sil bish-SHUR-ta!,Any setting,,Said to a man.
+150,Emergencies & Health,Hospital,مستشفى,mus-TASH-fa,Any setting,,
+151,Emergencies & Health,Pharmacy,صيدلية,say-da-LEE-ya,Any setting,,
+152,Emergencies & Health,I don't feel well,أنا مريض,a-na ma-REED,Any setting,,"Man speaking. Literally ""I am sick""."
+153,Emergencies & Health,It hurts here,يؤلمني هنا,yu'-LI-mu-nee HU-na,Any setting,,
+154,Emergencies & Health,I lost my passport,فقدت جواز سفري,fa-QAD-tu ja-WAAZ SA-fa-ree,Any setting,,
+155,Emergencies & Health,My bag was stolen,سُرقت حقيبتي,SU-ri-qat ha-QEE-ba-tee,Any setting,,

@@ -1,0 +1,156 @@
+#,Category,English,Japanese,Rōmaji,Sounds Like,Register,Situation,Usage notes
+1,Greetings & Politeness,Hello,こんにちは,konnichiwa,kohn-nee-chee-wah,Any setting,,"Daytime greeting, fine with anyone."
+2,Greetings & Politeness,Good morning,おはようございます,ohayō gozaimasu,oh-hah-yoh goh-zye-mahss,Polite,,
+3,Greetings & Politeness,Good evening,こんばんは,konbanwa,kohn-bahn-wah,Any setting,,
+4,Greetings & Politeness,Good night,おやすみなさい,oyasuminasai,oh-yah-soo-mee-nah-sigh,Polite,,
+5,Greetings & Politeness,Goodbye,さようなら,sayōnara,sah-yoh-nah-rah,Formal,,"Sounds final, like ""farewell""; rarely used day to day."
+6,Greetings & Politeness,See you later,またね,mata ne,mah-tah neh,Informal,,
+7,Greetings & Politeness,Please,お願いします,onegai shimasu,oh-neh-guy shee-mahss,Polite,asking for something,"Said when asking for something. When offering something, say どうぞ (dōzo)."
+8,Greetings & Politeness,Thank you,ありがとう,arigatō,ah-ree-gah-toh,Informal,,For friends and family. With anyone else use ありがとうございます.
+9,Greetings & Politeness,Thank you very much,ありがとうございます,arigatō gozaimasu,ah-ree-gah-toh goh-zye-mahss,Polite,,"The safe thank-you for strangers, staff and elders."
+10,Greetings & Politeness,You're welcome,どういたしまして,dō itashimashite,doh ee-tah-shee-mahsh-teh,Polite,,Textbook reply; in practice people wave thanks away.
+11,Greetings & Politeness,Yes,はい,hai,high,Polite,,
+12,Greetings & Politeness,No,いいえ,iie,ee-eh,Polite,,"A flat ""no"" can sound harsh; people soften refusals with ちょっと… (chotto...)."
+13,Greetings & Politeness,Excuse me,すみません,sumimasen,soo-mee-mah-sen,Polite,"getting attention, getting past, or a small apology","Also ""sorry"" and a light ""thank you"". The all-purpose polite word."
+14,Greetings & Politeness,I'm sorry,ごめんなさい,gomen nasai,goh-men nah-sigh,Informal,a personal apology,"A personal apology, for people you know."
+15,Greetings & Politeness,Nice to meet you,はじめまして,hajimemashite,hah-jee-meh-mahsh-teh,Polite,,"Said once, at a first meeting, usually followed by the phrase below."
+16,Greetings & Politeness,Welcome,ようこそ,yōkoso,yoh-koh-soh,Any setting,,
+17,Conversation Basics,How are you?,お元気ですか,o-genki desu ka?,oh-gen-kee dess kah,Polite,,"For someone you haven't seen for a while, not a daily greeting."
+18,Conversation Basics,"I'm fine, thanks",元気です、ありがとう,"genki desu, arigatō","gen-kee dess, ah-ree-gah-toh",Polite,,
+19,Conversation Basics,What's your name?,お名前は何ですか,o-namae wa nan desu ka?,oh-nah-mah-eh wah nahn dess kah,Polite,,
+20,Conversation Basics,My name is...,私は……です,watashi wa ... desu,wah-tah-shee wah ... dess,Polite,,Usually said with just your family name.
+21,Conversation Basics,Where are you from?,どこから来ましたか,doko kara kimashita ka?,doh-koh kah-rah kee-mahsh-tah kah,Polite,,
+22,Conversation Basics,I'm from...,……から来ました,... kara kimashita,... kah-rah kee-mahsh-tah,Polite,,
+23,Conversation Basics,Do you speak English?,英語を話せますか,eigo o hanasemasu ka?,ay-goh oh hah-nah-seh-mahss kah,Polite,,
+24,Conversation Basics,I don't understand,わかりません,wakarimasen,wah-kah-ree-mah-sen,Polite,,
+25,Conversation Basics,I don't know,知りません,shirimasen,shee-ree-mah-sen,Polite,,Can sound curt; わかりません is the softer way to say you don't know.
+26,Conversation Basics,Please speak slowly,ゆっくり話してください,yukkuri hanashite kudasai,yook-koo-ree hah-nahsh-teh koo-dah-sigh,Polite,,
+27,Conversation Basics,Can you repeat that?,もう一度言ってください,mō ichido itte kudasai,moh ee-chee-doh eet-teh koo-dah-sigh,Polite,,
+28,Conversation Basics,How do you say...?,……は何と言いますか,... wa nan to iimasu ka?,...wah nahn toh ee-mahss kah,Polite,,
+29,Question Words,What?,何,nani?,nah-nee,Informal,asking what something is,On its own this is casual. With strangers use the polite form.
+30,Question Words,Who?,誰,dare?,dah-reh,Any setting,,
+31,Question Words,Where?,どこ,doko?,doh-koh,Any setting,,
+32,Question Words,When?,いつ,itsu?,ee-tsoo,Any setting,,
+33,Question Words,Why?,なぜ,naze?,nah-zeh,Any setting,,Slightly formal.
+34,Question Words,How?,どうやって,dō yatte?,doh yaht-teh,Any setting,,
+35,Question Words,How much?,いくら,ikura?,ee-koo-rah,Any setting,,
+36,Question Words,Which?,どれ,dore?,doh-reh,Any setting,,
+37,Numbers,One,一,ichi,ee-chee,Any setting,,
+38,Numbers,Two,二,ni,nee,Any setting,,
+39,Numbers,Three,三,san,sahn,Any setting,,
+40,Numbers,Four,四,yon,yohn,Any setting,,
+41,Numbers,Five,五,go,goh,Any setting,,
+42,Numbers,Six,六,roku,roh-koo,Any setting,,
+43,Numbers,Seven,七,nana,nah-nah,Any setting,,
+44,Numbers,Eight,八,hachi,hah-chee,Any setting,,
+45,Numbers,Nine,九,kyū,kyoo,Any setting,,
+46,Numbers,Ten,十,jū,joo,Any setting,,
+47,Numbers,One hundred,百,hyaku,hyah-koo,Any setting,,
+48,Time,Today,今日,kyō,kyoh,Any setting,,
+49,Time,Tomorrow,明日,ashita,ah-shee-tah,Any setting,,
+50,Time,Yesterday,昨日,kinō,kee-noh,Any setting,,
+51,Time,Now,今,ima,ee-mah,Any setting,,
+52,Time,Later,後で,ato de,ah-toh deh,Any setting,,
+53,Time,Morning,朝,asa,ah-sah,Any setting,,
+54,Time,Afternoon,午後,gogo,goh-goh,Any setting,,
+55,Time,Night,夜,yoru,yoh-roo,Any setting,,
+56,Time,Day,日,hi,hee,Any setting,,
+57,Time,Week,週,shū,shoo,Any setting,,
+58,Getting Around,Where is...?,……はどこですか,... wa doko desu ka?,...wah doh-koh dess kah,Polite,,
+59,Getting Around,Bathroom,トイレ,toire,toy-reh,Any setting,,
+60,Getting Around,Hotel,ホテル,hoteru,hoh-teh-roo,Any setting,,
+61,Getting Around,Airport,空港,kūkō,koo-koh,Any setting,,
+62,Getting Around,Train station,駅,eki,eh-kee,Any setting,,
+63,Getting Around,Bus,バス,basu,bah-soo,Any setting,,
+64,Getting Around,Taxi,タクシー,takushī,tah-koo-shee,Any setting,,
+65,Getting Around,Ticket,切符,kippu,keep-poo,Any setting,,
+66,Getting Around,Left,左,hidari,hee-dah-ree,Any setting,,
+67,Getting Around,Right,右,migi,mee-ghee,Any setting,,
+68,Getting Around,Straight ahead,まっすぐ,massugu,mahss-soo-goo,Any setting,,
+69,Getting Around,Here,ここ,koko,koh-koh,Any setting,,
+70,Getting Around,There,あそこ,asoko,ah-soh-koh,Any setting,,
+71,Getting Around,I'm lost,道に迷いました,michi ni mayoimashita,mee-chee nee mah-yoy-mahsh-tah,Polite,,
+72,Food & Dining,Restaurant,レストラン,resutoran,reh-soo-toh-rahn,Any setting,,
+73,Food & Dining,Water,水,mizu,mee-zoo,Any setting,,
+74,Food & Dining,Coffee,コーヒー,kōhī,koh-hee,Any setting,,
+75,Food & Dining,Tea,お茶,ocha,oh-chah,Any setting,,
+76,Food & Dining,Beer,ビール,bīru,bee-roo,Any setting,,
+77,Food & Dining,Wine,ワイン,wain,wine,Any setting,,
+78,Food & Dining,Bread,パン,pan,pahn,Any setting,,
+79,Food & Dining,Food,食べ物,tabemono,tah-beh-moh-noh,Any setting,,
+80,Food & Dining,I would like...,……をください,... o kudasai,...oh koo-dah-sigh,Polite,,The standard way to order or ask for an item.
+81,Food & Dining,"The bill, please",お会計お願いします,o-kaikei onegai shimasu,oh-kye-kay oh-neh-guy shee-mahss,Polite,,
+82,Food & Dining,How much does it cost?,いくらですか,ikura desu ka?,ee-koo-rah dess kah,Polite,,
+83,Food & Dining,Money,お金,okane,oh-kah-neh,Any setting,,
+84,Food & Dining,Delicious,おいしい,oishii,oy-shee,Any setting,,Plain form. Add です to be polite.
+85,Food & Dining,I'm hungry,お腹が空きました,onaka ga sukimashita,oh-nah-kah gah soo-kee-mahsh-tah,Polite,,
+86,Essential Words,Help!,助けて！,tasukete!,tah-soo-keh-teh,Any setting,,"Plain form, which is fine in an emergency."
+87,Essential Words,Doctor,医者,isha,ee-shah,Any setting,,The plain word. Address a doctor as 先生 (sensei).
+88,Essential Words,Police,警察,keisatsu,kay-saht-soo,Any setting,,
+89,Essential Words,I need...,……が必要です,... ga hitsuyō desu,...gah hee-tsoo-yoh dess,Polite,,
+90,Essential Words,I want...,……が欲しいです,... ga hoshii desu,...gah hoh-shee dess,Polite,,"Polite but direct. To ask for something, ……をください is more natural."
+91,Essential Words,I like it,好きです,suki desu,soo-kee dess,Polite,,
+92,Essential Words,Good,いい,ii,ee,Any setting,"good; also ""OK""",Adjectives on these cards are in the plain form. Add です to be polite: いいです.
+93,Essential Words,Bad,悪い,warui,wah-roo-ee,Any setting,,
+94,Essential Words,Big,大きい,ōkii,oh-kee,Any setting,,
+95,Essential Words,Small,小さい,chiisai,chee-sigh,Any setting,,
+96,Essential Words,Hot,熱い,atsui,ah-tsoo-ee,Any setting,hot to the touch; food and drink,
+97,Essential Words,Cold,冷たい,tsumetai,tsoo-meh-tie,Any setting,cold to the touch; drinks,
+98,Essential Words,Open,営業中,eigyōchū,ay-gyoh-choo,Any setting,sign on a shop,
+99,Essential Words,Closed,閉店,heiten,hay-ten,Any setting,sign on a shop,
+100,Essential Words,Cheers!,乾杯！,kanpai!,kahn-pie,Any setting,,Wait for everyone to be served and for the toast before drinking.
+101,Helping a Visitor,Can I help you?,お手伝いしましょうか,otetsudai shimashō ka?,oh-teh-tsoo-dye shee-mah-shoh kah,Polite,offering help to a stranger,
+102,Helping a Visitor,Are you lost?,道に迷いましたか,michi ni mayoimashita ka?,mee-chee nee mah-yoy-mahsh-tah kah,Polite,,
+103,Helping a Visitor,Where do you want to go?,どこに行きたいですか,doko ni ikitai desu ka?,doh-koh nee ee-kee-tie dess kah,Polite,,
+104,Helping a Visitor,Follow me,ついてきてください,tsuite kite kudasai,tsoo-ee-teh kee-teh koo-dah-sigh,Polite,,
+105,Helping a Visitor,This way,こちらです,kochira desu,koh-chee-rah dess,Polite,showing someone the way,
+106,Helping a Visitor,It's near,近いです,chikai desu,chee-kye dess,Polite,,
+107,Helping a Visitor,It's far,遠いです,tōi desu,toh-ee dess,Polite,,
+108,Helping a Visitor,Turn left,左に曲がってください,hidari ni magatte kudasai,hee-dah-ree nee mah-gaht-teh koo-dah-sigh,Polite,,
+109,Helping a Visitor,Wait a moment,少々お待ちください,shōshō omachi kudasai,shoh-shoh oh-mah-chee koo-dah-sigh,Formal,,What staff say to customers.
+110,Helping a Visitor,Are you okay?,大丈夫ですか,daijōbu desu ka?,dye-joh-boo dess kah,Polite,checking on someone,
+111,Helping a Visitor,Do you need a doctor?,お医者さんが必要ですか,oisha-san ga hitsuyō desu ka?,oh-ee-shah-sahn gah hee-tsoo-yoh dess kah,Polite,,
+112,Helping a Visitor,Don't worry,心配しないでください,shinpai shinaide kudasai,sheen-pie shee-nye-deh koo-dah-sigh,Polite,,
+113,Helping a Visitor,No problem,大丈夫です,daijōbu desu,dye-joh-boo dess,Polite,,
+114,Helping a Visitor,I speak a little Japanese,日本語を少し話せます,nihongo o sukoshi hanasemasu,nee-hohn-goh oh soo-koh-shee hah-nah-seh-mahss,Polite,,
+115,Helping a Visitor,Do you understand?,わかりますか,wakarimasu ka?,wah-kah-ree-mahss kah,Polite,,
+116,Helping a Visitor,I'll get help,助けを呼びます,tasuke o yobimasu,tah-soo-keh oh yoh-bee-mahss,Polite,,
+117,Helping a Visitor,Be careful,気をつけてください,ki o tsukete kudasai,kee oh tsoo-keh-teh koo-dah-sigh,Polite,,
+118,Helping a Visitor,Have a good trip,よい旅を,yoi tabi o,yoy tah-bee oh,Any setting,,
+119,Travel Essentials,Can you help me?,手伝ってもらえますか,tetsudatte moraemasu ka?,teh-tsoo-daht-teh moh-rah-eh-mahss kah,Polite,"asking a stranger, not an emergency",
+120,Travel Essentials,I don't speak Japanese,日本語は話せません,nihongo wa hanasemasen,nee-hohn-goh wah hah-nah-seh-mah-sen,Polite,,
+121,Travel Essentials,Can you write it down?,書いてもらえますか,kaite moraemasu ka?,kye-teh moh-rah-eh-mahss kah,Polite,,
+122,Travel Essentials,How do I get to...?,……へはどう行けばいいですか,... e wa dō ikeba ii desu ka?,...eh wah doh ee-keh-bah ee dess kah,Polite,,Say the place first.
+123,Travel Essentials,"To this address, please",この住所までお願いします,kono jūsho made onegai shimasu,koh-noh joo-shoh mah-deh oh-neh-guy shee-mahss,Polite,in a taxi,Said to a taxi driver while showing the address.
+124,Travel Essentials,"Stop here, please",ここで止めてください,koko de tomete kudasai,koh-koh deh toh-meh-teh koo-dah-sigh,Polite,in a taxi,
+125,Travel Essentials,What time is it?,今何時ですか,ima nanji desu ka?,ee-mah nahn-jee dess kah,Polite,,
+126,Travel Essentials,What time does it open?,何時に開きますか,nanji ni akimasu ka?,nahn-jee nee ah-kee-mahss kah,Polite,,
+127,Travel Essentials,Exit,出口,deguchi,deh-goo-chee,Any setting,on a sign,
+128,Travel Essentials,Men,男,otoko,oh-toh-koh,Any setting,on a restroom door,Signs may also read 男性 / 女性 or 紳士 / 婦人.
+129,Travel Essentials,I have a reservation,予約しています,yoyaku shite imasu,yoh-yah-koo shteh ee-mahss,Polite,,
+130,Travel Essentials,What's the Wi-Fi password?,Wi-Fiのパスワードは何ですか,Wi-Fi no pasuwādo wa nan desu ka?,wye-fye noh pah-soo-wah-doh wah nahn dess kah,Polite,,
+131,Travel Essentials,Can you take our photo?,写真を撮ってもらえますか,shashin o totte moraemasu ka?,shah-sheen oh toht-teh moh-rah-eh-mahss kah,Polite,,
+132,Travel Essentials,Let's go,行きましょう,ikimashō,ee-kee-mah-shoh,Polite,,
+133,Travel Essentials,This one,これ,kore,koh-reh,Any setting,pointing at something,
+134,Travel Essentials,With...,……と一緒に,... to issho ni,...toh ees-shoh nee,Any setting,"ordering, as in ""with milk""","""Together with""; say the thing first."
+135,Travel Essentials,Without...,……なしで,... nashi de,...nah-shee deh,Any setting,"ordering, as in ""without ice""",Say the thing first.
+136,Travel Essentials,A little,少し,sukoshi,soo-koh-shee,Any setting,,
+137,Travel Essentials,More,もっと,motto,moht-toh,Any setting,,
+138,Shopping & Money,Do you have...?,……はありますか,... wa arimasu ka?,...wah ah-ree-mahss kah,Polite,in a shop or restaurant,
+139,Shopping & Money,Can I pay by card?,カードで払えますか,kādo de haraemasu ka?,kah-doh deh hah-rah-eh-mahss kah,Polite,,Small restaurants and shops in Japan are often cash only.
+140,Shopping & Money,Cash,現金,genkin,gen-keen,Any setting,,
+141,Shopping & Money,ATM,ATM,ē-tī-emu,ay-tee-eh-moo,Any setting,,
+142,Shopping & Money,Too expensive,高すぎます,takasugimasu,tah-kah-soo-ghee-mahss,Polite,,
+143,Shopping & Money,I'm just looking,見ているだけです,mite iru dake desu,mee-teh ee-roo dah-keh dess,Polite,in a shop,
+144,Food & Dining,"A table for two, please",二人です,futari desu,foo-tah-ree dess,Polite,,"Literally ""two people"": what you tell staff at the door."
+145,Food & Dining,"The menu, please",メニューをお願いします,menyū o onegai shimasu,men-yoo oh oh-neh-guy shee-mahss,Polite,,
+146,Food & Dining,I'm vegetarian,ベジタリアンです,bejitarian desu,beh-jee-tah-ree-ahn dess,Polite,,"Fish stock is in many dishes that look vegetarian, so ask."
+147,Food & Dining,I'm allergic to...,……アレルギーがあります,... arerugī ga arimasu,...ah-reh-roo-ghee gah ah-ree-mahss,Polite,,Say the food first.
+148,Emergencies & Health,Call an ambulance!,救急車を呼んでください！,kyūkyūsha o yonde kudasai!,kyoo-kyoo-shah oh yohn-deh koo-dah-sigh,Polite,,
+149,Emergencies & Health,Call the police!,警察を呼んでください！,keisatsu o yonde kudasai!,kay-saht-soo oh yohn-deh koo-dah-sigh,Polite,,
+150,Emergencies & Health,Hospital,病院,byōin,byoh-een,Any setting,,
+151,Emergencies & Health,Pharmacy,薬局,yakkyoku,yahk-kyoh-koo,Any setting,,
+152,Emergencies & Health,I don't feel well,気分が悪いです,kibun ga warui desu,kee-boon gah wah-roo-ee dess,Polite,,
+153,Emergencies & Health,It hurts here,ここが痛いです,koko ga itai desu,koh-koh gah ee-tie dess,Polite,,
+154,Emergencies & Health,I lost my passport,パスポートをなくしました,pasupōto o nakushimashita,pah-soo-poh-toh oh nah-koo-shee-mahsh-tah,Polite,,
+155,Emergencies & Health,My bag was stolen,かばんを盗まれました,kaban o nusumaremashita,kah-bahn oh noo-soo-mah-reh-mahsh-tah,Polite,,

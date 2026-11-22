@@ -1,0 +1,64 @@
+#,English,Type,Form,Korean,Romanization,Sounds Like
+1,Hello,Same meaning,Formal,안녕하십니까,an-nyeong-ha-sim-ni-kka,ahn-nyong-hah-sheem-nee-kkah
+1,Hello,Same meaning,Informal,안녕,an-nyeong,ahn-nyong
+1,Hello,Other situation,Answering the phone,여보세요,yeo-bo-se-yo,yaw-boh-seh-yo
+2,Good morning,Same meaning,Polite,좋은 아침이에요,jo-eun a-chim-i-e-yo,joh-oon ah-cheem-ee-eh-yo
+4,Good night,Same meaning,"Polite, to a peer",잘 자요,jal ja-yo,jahl jah-yo
+4,Good night,Same meaning,Informal,잘 자,jal ja,jahl jah
+5,Goodbye,Same meaning,Informal,잘 가,jal ga,jahl gah
+5,Goodbye,Other situation,When you are the one leaving,안녕히 계세요,an-nyeong-hi gye-se-yo,ahn-nyong-hee gyeh-seh-yo
+6,See you later,Same meaning,Formal,나중에 뵙겠습니다,na-jung-e boep-get-seum-ni-da,nah-joong-eh bwep-get-soom-nee-dah
+6,See you later,Same meaning,Informal,나중에 봐,na-jung-e bwa,nah-joong-eh bwah
+7,Please,Same meaning,Polite,부탁해요,bu-tak-hae-yo,boo-tah-keh-yo
+7,Please,Other situation,Asking for a thing (name it first),...주세요,...ju-se-yo,...joo-seh-yo
+7,Please,Other situation,"Handing something over (""here you are"")",여기요,yeo-gi-yo,yaw-ghee-yo
+8,Thank you,Same meaning,Polite,고마워요,go-ma-wo-yo,goh-mah-waw-yo
+8,Thank you,Same meaning,Informal,고마워,go-ma-wo,goh-mah-waw
+10,You're welcome,Same meaning,"Everyday (""it's nothing"")",아니에요,a-ni-e-yo,ah-nee-eh-yo
+11,Yes,Same meaning,Informal,응,eung,oong
+12,No,Same meaning,Informal,아니,a-ni,ah-nee
+13,Excuse me,Other situation,Calling staff over,저기요,jeo-gi-yo,jaw-ghee-yo
+13,Excuse me,Other situation,"Squeezing past someone (""just a moment"")",잠시만요,jam-si-man-yo,jahm-shee-mahn-yo
+14,I'm sorry,Same meaning,Polite,미안해요,mi-an-hae-yo,mee-ahn-heh-yo
+14,I'm sorry,Same meaning,Informal,미안해,mi-an-hae,mee-ahn-heh
+15,Nice to meet you,Same meaning,Polite,만나서 반가워요,man-na-seo ban-ga-wo-yo,mahn-nah-saw bahn-gah-waw-yo
+16,Welcome,Other situation,What shop staff say,어서 오세요,eo-seo o-se-yo,aw-saw oh-seh-yo
+17,How are you?,Same meaning,Informal,잘 지내?,jal ji-nae?,jahl jee-neh
+19,What's your name?,Same meaning,"More respectful, to elders",성함이 어떻게 되세요?,seong-ham-i eo-tteo-ke doe-se-yo?,song-hahm-ee aw-taw-keh dweh-seh-yo
+19,What's your name?,Same meaning,Informal,이름이 뭐야?,i-reum-i mwo-ya?,ee-room-ee mwaw-yah
+20,My name is...,Same meaning,Polite,저는 ...이에요,jeo-neun ...i-e-yo,jaw-noon ...ee-eh-yo
+21,Where are you from?,Same meaning,More respectful,어디에서 오셨어요?,eo-di-e-seo o-syeo-sseo-yo?,aw-dee-eh-saw oh-shaw-saw-yo
+21,Where are you from?,Same meaning,Informal,어디에서 왔어?,eo-di-e-seo wa-sseo?,aw-dee-eh-saw wah-saw
+23,Do you speak English?,Same meaning,More respectful,영어 하실 수 있으세요?,yeong-eo ha-sil su i-sseu-se-yo?,yong-aw hah-sheel soo ee-soo-seh-yo
+25,I don't know,Same meaning,Softer,모르겠어요,mo-reu-ge-sseo-yo,moh-roo-geh-saw-yo
+25,I don't know,Same meaning,Informal,몰라,mol-la,mohl-lah
+29,What?,Same meaning,Polite,뭐예요?,mwo-ye-yo?,mwaw-yeh-yo
+29,What?,Other situation,"Polite (""sorry, what was that?"")",네?,ne?,neh
+30,Who?,Same meaning,Polite,누구예요?,nu-gu-ye-yo?,noo-goo-yeh-yo
+31,Where?,Same meaning,Polite,어디예요?,eo-di-ye-yo?,aw-dee-yeh-yo
+32,When?,Same meaning,Polite,언제예요?,eon-je-ye-yo?,awn-jeh-yeh-yo
+33,Why?,Same meaning,Polite,왜요?,wae-yo?,weh-yo
+34,How?,Same meaning,Polite,어떻게요?,eo-tteo-ke-yo?,aw-taw-keh-yo
+35,How much?,Same meaning,Polite,얼마예요?,eol-ma-ye-yo?,awl-mah-yeh-yo
+36,Which?,Same meaning,Polite,어느 거예요?,eo-neu geo-ye-yo?,aw-noo gaw-yeh-yo
+52,Later,Other situation,"In a little while, later today",이따가,i-tta-ga,ee-ttah-gah
+84,Delicious,Same meaning,Formal,맛있습니다,ma-sit-seum-ni-da,mah-sheet-soom-nee-dah
+84,Delicious,Same meaning,Informal,맛있어,ma-si-sseo,mah-shee-saw
+85,I'm hungry,Same meaning,Informal,배고파,bae-go-pa,beh-goh-pah
+87,Doctor,Other situation,Addressing a doctor,의사 선생님,ui-sa seon-saeng-nim,wee-sah sawn-seng-neem
+90,I want...,Other situation,"""I want to (do something)""",...하고 싶어요,...ha-go si-peo-yo,...hah-goh shee-paw-yo
+92,Good,Other situation,"""It's fine"", ""I'm OK"", ""no, thank you""",괜찮아요,gwaen-chan-a-yo,gwen-chahn-ah-yo
+96,Hot,Other situation,"The weather, or feeling hot",더워요,deo-wo-yo,daw-waw-yo
+96,Hot,Other situation,Spicy food,매워요,mae-wo-yo,meh-waw-yo
+97,Cold,Other situation,"The weather, or feeling cold",추워요,chu-wo-yo,choo-waw-yo
+98,Open,Other situation,A door or shop that is open right now,열려 있어요,yeol-lyeo i-sseo-yo,yawl-lyaw ee-saw-yo
+99,Closed,Other situation,A door or shop that is shut right now,닫혀 있어요,da-chyeo i-sseo-yo,dah-chaw ee-saw-yo
+108,Turn left,Other situation,Turn right,오른쪽으로 가세요,o-reun-jjok-eu-ro ga-se-yo,oh-roon-jjoh-goo-roh gah-seh-yo
+109,Wait a moment,Same meaning,Formal,잠시만 기다려 주세요,jam-si-man gi-da-ryeo ju-se-yo,jahm-shee-mahn ghee-dah-ryaw joo-seh-yo
+112,Don't worry,Same meaning,Informal,걱정하지 마,geok-jeong-ha-ji ma,gawk-jong-hah-jee mah
+126,What time does it open?,Other situation,What time does it close?,몇 시에 닫아요?,myeot si-e dad-a-yo?,myawt shee-eh dah-dah-yo
+127,Exit,Other situation,Entrance,입구,ip-gu,eep-goo
+128,Men,Other situation,Women,여자,yeo-ja,yaw-jah
+132,Let's go,Same meaning,Informal,가자,ga-ja,gah-jah
+133,This one,Other situation,"That one, near the listener",그거,geu-geo,goo-gaw
+133,This one,Other situation,"That one, over there",저거,jeo-geo,jaw-gaw

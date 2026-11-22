@@ -1,0 +1,54 @@
+#,English,Type,Form,Japanese,Rōmaji,Sounds Like
+1,Hello,Other situation,Answering the phone,もしもし,moshi moshi,moh-shee moh-shee
+2,Good morning,Same meaning,Informal,おはよう,ohayō,oh-hah-yoh
+4,Good night,Same meaning,Informal,おやすみ,oyasumi,oh-yah-soo-mee
+5,Goodbye,Same meaning,Informal,じゃあね,jā ne,jah neh
+5,Goodbye,Other situation,"Polite, leaving work or a meeting",失礼します,shitsurei shimasu,shee-tsoo-ray shee-mahss
+6,See you later,Same meaning,Polite,ではまた,dewa mata,deh-wah mah-tah
+7,Please,Same meaning,Informal,お願い,onegai,oh-neh-guy
+7,Please,Other situation,"Offering, or letting someone go first (""go ahead"")",どうぞ,dōzo,doh-zoh
+10,You're welcome,Same meaning,"Everyday (""no, no"")",いえいえ,ie ie,ee-eh ee-eh
+11,Yes,Same meaning,Informal,うん,un,oon
+12,No,Same meaning,Informal,ううん,uun,oo-oon
+14,I'm sorry,Same meaning,Formal apology,申し訳ありません,mōshiwake arimasen,moh-shee-wah-keh ah-ree-mah-sen
+14,I'm sorry,Same meaning,Very informal,ごめん,gomen,goh-men
+15,Nice to meet you,Other situation,What follows it,よろしくお願いします,yoroshiku onegai shimasu,yoh-rohsh-koo oh-neh-guy shee-mahss
+16,Welcome,Other situation,What shop staff say (no reply needed),いらっしゃいませ,irasshaimase,ee-rahs-shy-mah-seh
+17,How are you?,Same meaning,Informal,元気？,genki?,gen-kee
+18,"I'm fine, thanks",Same meaning,"More polite (""thanks to you, I'm well"")",おかげさまで、元気です,"okagesama de, genki desu","oh-kah-geh-sah-mah deh, gen-kee dess"
+19,What's your name?,Same meaning,Informal,名前は？,namae wa?,nah-mah-eh wah
+20,My name is...,Same meaning,"Formal, introducing yourself",……と申します,... to mōshimasu,...toh moh-shee-mahss
+20,My name is...,Same meaning,"Man speaking, casual",僕は……です,boku wa ... desu,boh-koo wah ... dess
+21,Where are you from?,Same meaning,More respectful,どちらからいらっしゃいましたか,dochira kara irasshaimashita ka?,doh-chee-rah kah-rah ee-rahs-shy-mahsh-tah kah
+21,Where are you from?,Same meaning,Informal,どこから来たの？,doko kara kita no?,doh-koh kah-rah kee-tah noh
+24,I don't understand,Same meaning,Informal,わからない,wakaranai,wah-kah-rah-nye
+25,I don't know,Same meaning,Informal,知らない,shiranai,shee-rah-nye
+27,Can you repeat that?,Same meaning,Informal,もう一回言って,mō ikkai itte,moh eek-kye eet-teh
+29,What?,Same meaning,Polite,何ですか,nan desu ka?,nahn dess kah
+33,Why?,Same meaning,"Polite, everyday",どうしてですか,dōshite desu ka?,doh-shteh dess kah
+33,Why?,Same meaning,Informal,なんで？,nande?,nahn-deh
+84,Delicious,Same meaning,Polite,おいしいです,oishii desu,oy-shee dess
+84,Delicious,Same meaning,"Man speaking, casual",うまい,umai,oo-my
+85,I'm hungry,Same meaning,Informal,お腹すいた,onaka suita,oh-nah-kah soo-ee-tah
+85,I'm hungry,Same meaning,"Man speaking, casual",腹減った,hara hetta,hah-rah het-tah
+86,Help!,Same meaning,Polite,助けてください,tasukete kudasai,tah-soo-keh-teh koo-dah-sigh
+87,Doctor,Other situation,"Polite, talking about a doctor",お医者さん,oisha-san,oh-ee-shah-sahn
+91,I like it,Same meaning,Informal,好き,suki,soo-kee
+92,Good,Other situation,"""It's fine"", ""I'm OK"", ""no problem""",大丈夫,daijōbu,dye-joh-boo
+92,Good,Other situation,"""OK, understood""",わかりました,wakarimashita,wah-kah-ree-mahsh-tah
+96,Hot,Other situation,"The weather, or feeling hot (same sound, different character)",暑い,atsui,ah-tsoo-ee
+96,Hot,Other situation,Spicy food,辛い,karai,kah-rye
+97,Cold,Other situation,"The weather, or feeling cold",寒い,samui,sah-moo-ee
+98,Open,Other situation,A door or shop that is open right now,開いています,aite imasu,ah-ee-teh ee-mahss
+99,Closed,Other situation,A door or shop that is shut right now,閉まっています,shimatte imasu,shee-maht-teh ee-mahss
+108,Turn left,Other situation,Turn right,右に曲がってください,migi ni magatte kudasai,mee-ghee nee mah-gaht-teh koo-dah-sigh
+109,Wait a moment,Same meaning,"Polite, everyday",ちょっと待ってください,chotto matte kudasai,choht-toh maht-teh koo-dah-sigh
+112,Don't worry,Same meaning,Informal,心配しないで,shinpai shinaide,sheen-pie shee-nye-deh
+117,Be careful,Other situation,"Urgent warning (""Watch out!"")",危ない！,abunai!,ah-boo-nye
+126,What time does it open?,Other situation,What time does it close?,何時に閉まりますか,nanji ni shimarimasu ka?,nahn-jee nee shee-mah-ree-mahss kah
+127,Exit,Other situation,Entrance,入口,iriguchi,ee-ree-goo-chee
+128,Men,Other situation,Women,女,onna,ohn-nah
+132,Let's go,Same meaning,Informal,行こう,ikō,ee-koh
+133,This one,Other situation,"That one, near the listener",それ,sore,soh-reh
+133,This one,Other situation,"That one, over there",あれ,are,ah-reh
+137,More,Other situation,Another helping,おかわり,okawari,oh-kah-wah-ree
