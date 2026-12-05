@@ -46,6 +46,17 @@ function seg(label, options, value, onChange) {
   return wrap;
 }
 
+/** Dropdown menu. options: [[value, label], ...]. `sel.set(v)` moves the selection silently. */
+function dropdown(label, options, value, onChange) {
+  const sel = el('select', { class: 'select', 'aria-label': label,
+    // Hand focus back to the page afterwards, so the keyboard shortcuts keep working.
+    onchange: () => { onChange(sel.value); sel.blur(); } },
+    options.map(([v, text]) => el('option', { value: v }, text)));
+  sel.set = v => { sel.value = v; };
+  sel.set(value);
+  return sel;
+}
+
 function control(label, node) {
   return el('label', { class: 'control' }, el('span', {}, label), node);
 }
@@ -145,7 +156,7 @@ function cardsView(root) {
   const s = {
     lang: BY_ID.get(location.hash.slice(1)) ?? BY_ID.get(saved.lang) ?? LANGUAGES[0],
     category: pick(saved.category, ['all', ...CATEGORIES.map((_, i) => String(i))], 'all'),
-    front: pick(saved.front, ['native', 'english', 'phonetic', 'random'], 'english'),
+    front: pick(saved.front, ['native', 'english', 'phonetic', 'random'], 'native'),
     order: pick(saved.order, ['shuffled', 'numbered'], 'shuffled'),
     pool: pick(saved.pool, ['all', 'learning'], 'all'),
     deck: [], i: 0, flipped: false,
@@ -165,7 +176,7 @@ function cardsView(root) {
   const flipBtn = el('button', { class: 'btn primary', type: 'button', onclick: flip }, 'Flip');
   const speakBtn = el('button', { class: 'btn', type: 'button', onclick: speak }, '🔊 Speak');
   const knownBtn = el('button', { class: 'btn', type: 'button', onclick: toggleKnown });
-  const langSeg = seg('Language', LANGUAGES.map(l => [l.id, l.name]), s.lang.id, v => setLang(BY_ID.get(v)));
+  const langSeg = dropdown('Language', LANGUAGES.map(l => [l.id, l.name]), s.lang.id, v => setLang(BY_ID.get(v)));
 
   const current = () => s.deck[s.i];
 
@@ -360,7 +371,7 @@ function cardsView(root) {
   root.append(el('div', { class: 'cards' },
     el('div', { class: 'controls' },
       control('Language', langSeg),
-      control('Category', seg('Category', [['all', 'All'], ...CATEGORIES.map((c, i) => [String(i), c])], s.category, v => { s.category = v; build(); })),
+      control('Category', dropdown('Category', [['all', 'All'], ...CATEGORIES.map((c, i) => [String(i), c])], s.category, v => { s.category = v; build(); })),
       control('Show first', seg('Show first', [['native', 'Native'], ['english', 'English'], ['phonetic', 'Phonetic'], ['random', 'Random']], s.front, v => { s.front = v; build(); })),
       control('Order', seg('Order', [['shuffled', 'Shuffled'], ['numbered', 'In order']], s.order, v => { s.order = v; build(); })),
       control('Cards', seg('Cards', [['all', 'All'], ['learning', 'Still learning']], s.pool, v => { s.pool = v; build(); })),
@@ -395,6 +406,7 @@ const keys = cardsView(document.getElementById('view'));
 
 document.addEventListener('keydown', e => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.target instanceof HTMLSelectElement) return;   // let an open dropdown use its own keys
   const fn = keys[e.key.length === 1 ? e.key.toLowerCase() : e.key];
   if (!fn) return;
   e.preventDefault();          // also stops Space from re-clicking a focused button
